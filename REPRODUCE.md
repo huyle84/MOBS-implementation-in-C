@@ -1,7 +1,7 @@
 # Reproducing the measurements of the manuscript
 
 This file maps every measured number in the manuscript (Computer Standards &
-Interfaces submission, version `MOBS-CSI-23-11-2026-v2`) to the command and the
+Interfaces submission) to the command and the
 log that produced it. All logs are in `bench/results/`. Opening sizes and
 constraint counts are deterministic; times depend on the machine.
 
