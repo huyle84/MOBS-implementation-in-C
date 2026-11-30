@@ -1,7 +1,7 @@
 # MOBS[ML-DSA] — reference implementation in C
 
 A complete implementation of **MOBS (Modular-Opening Blind Signatures)** as
-described in the accompanying manuscript (version `MOBS-CSI-23-11-2026-v2`):
+described in the accompanying manuscript:
 
 * **Unmodified ML-DSA (FIPS 204) signer.** Two-move blind issuance: the signer
   receives a 32/48/64-byte string `C = SHAKE256(DS_com‖r‖m)` and returns exactly
