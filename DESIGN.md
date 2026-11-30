@@ -2,7 +2,7 @@
 
 This document specifies exactly what the code computes and why the parameters
 give the claimed security. It follows the manuscript submitted to
-Computer Standards & Interfaces (`MOBS-CSI-23-11-2026-v2`): Sect. 3 (base scheme
+Computer Standards & Interfaces): Sect. 3 (base scheme
 `B[Sig,Com]`, module `M[B,NIZK]`), Sect. 4.4 (opening relation (O1)–(O8)),
 Sect. 4.5 and Appendix A (Ligero/BCS, zero knowledge and OSE).
 
